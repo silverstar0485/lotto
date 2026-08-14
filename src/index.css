@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Lotto Ball 3D Shading & Gradients */
+  .ball-yellow {
+    background: radial-gradient(circle at 35% 35%, #FFF099 0%, #FBC400 50%, #D49E00 100%);
+    color: #1c1917;
+    box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(251, 196, 0, 0.3);
+  }
+
+  .ball-blue {
+    background: radial-gradient(circle at 35% 35%, #D4F1FF 0%, #69C8F2 50%, #2A8CB8 100%);
+    color: #ffffff;
+    box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(105, 200, 242, 0.3);
+  }
+
+  .ball-red {
+    background: radial-gradient(circle at 35% 35%, #FFD4D4 0%, #FF7272 50%, #C92A2A 100%);
+    color: #ffffff;
+    box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(255, 114, 114, 0.3);
+  }
+
+  .ball-gray {
+    background: radial-gradient(circle at 35% 35%, #E6E6E6 0%, #AAAAAA 50%, #666666 100%);
+    color: #ffffff;
+    box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(170, 170, 170, 0.3);
+  }
+
+  .ball-green {
+    background: radial-gradient(circle at 35% 35%, #E8F7B8 0%, #B0D840 50%, #769E12 100%);
+    color: #ffffff;
+    box-shadow: inset -2px -2px 6px rgba(0, 0, 0, 0.4), 0 4px 10px rgba(176, 216, 64, 0.3);
+  }
+
+  .ball-disabled {
+    background: #334155;
+    color: #64748b;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.5);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
